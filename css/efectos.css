@@ -1,0 +1,126 @@
+/* Animaciones y hovers */
+
+.a,
+.button,
+.input,
+.tarjeta-lanzamiento,
+.card-detalle,
+.item-artista {
+    transition: all 0.3s ease;
+}
+
+.enlace-menu::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: var(--grad-azul-plateado);
+    transition: width 0.3s ease;
+}
+
+.enlace-menu:hover::after {
+    width: 100%;
+}
+
+.enlace-menu:hover {
+    color: var(--azul-primario);
+    text-shadow: 0 0 12px rgba(46, 168, 255, 0.25);
+}
+
+.tarjeta-lanzamiento:hover,
+.card-detalle:hover,
+.card-album:hover,
+.tarjeta-festival:hover,
+.tarjeta-festival-simple:hover {
+    transform: translateY(-6px);
+    border-color: rgba(200, 206, 214, 0.3);
+    box-shadow: 0 15px 40px rgba(46, 168, 255, 0.12);
+}
+
+.boton-enlace:hover,
+.boton-info:hover {
+    background: linear-gradient(90deg, rgba(46, 168, 255, 0.25), rgba(200, 206, 214, 0.15));
+    border-color: var(--plateado);
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(46, 168, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.boton-titulo:hover {
+    background: linear-gradient(90deg, rgba(70, 20, 221, 0.776), rgba(106, 89, 190, 0.805));
+    border-color: var(--plateado);
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(46, 56, 255, 0.373);
+    transform: translateY(-2px);
+}
+
+.track-item:hover {
+    background-color: rgba(46, 168, 255, 0.4);
+}
+
+.card-album:hover,
+.card-eps:hover,
+.card-single:hover,
+.sim-art:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.hero-artista::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 60%;
+    height: 150%;
+    background: radial-gradient(circle, rgba(70, 20, 221, 0.15) 0%, rgba(0,0,0,0) 60%);
+    z-index: -1;
+    pointer-events: none;
+    filter: blur(50px);
+}
+
+.img-hero {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+.hero-info .boton-info.primario {
+    background: linear-gradient(90deg, #4614dd, #6a59be);
+    border: none;
+    color: white;
+    box-shadow: 0 10px 20px -10px rgba(70, 20, 221, 0.5);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-info .boton-info.primario:hover {
+    box-shadow: 0 15px 25px -10px rgba(70, 20, 221, 0.7);
+    transform: translateY(-2px);
+}
+
+.enlace-red:hover {
+    color: var(--azul-primario);
+    text-shadow: 0 0 8px rgba(46, 168, 255, 0.4);
+}
+
+.entrada:focus {
+    border-color: var(--azul-primario);
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 10px rgba(46, 168, 255, 0.15);
+}
+
+.titulo-seccion {
+    animation: brilloTitulo 6s ease-in-out infinite;
+}
+
+@keyframes brilloTitulo {
+    0%,
+    100% {
+        filter: brightness(1);
+        text-shadow: none;
+    }
+    50% {
+        filter: brightness(1.2);
+        text-shadow: 0 0 15px rgba(200, 206, 214, 0.2);
+    }
+}

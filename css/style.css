@@ -1,0 +1,7 @@
+/* Css con todo el resto importado */
+
+@import url('base.css');
+@import url('layout.css');
+@import url('navegacion.css');
+@import url('componentes.css');
+@import url('efectos.css');

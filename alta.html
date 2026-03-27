@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hybrid Sound - Portal de Música Alternativa</title>
+    <meta name="author" content="Noa Gómez I García">
+    <meta name="description" content="Portal de música alternativa">
+    <link href="//es.pinterest.com/pin/24488391718062336/" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="fondo-oscuro">
+
+    <header class="cabecera">
+        <div class="logo">
+            <span class="logo-hybrid">Hybrid</span>
+            <span class="logo-sound">Sound</span>
+        </div>
+
+        <nav class="menu" aria-label="Navegación principal">
+            <ul class="lista-menu">
+                <li><a href="index.html" class="enlace-menu">Inicio</a></li>
+                <li><a href="detalleMusica.html" class="enlace-menu">Música del Momento</a></li>
+                <li><a href="alta.html" class="enlace-menu">Darse de Alta</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion">
+            <h1 class="titulo-seccion">Crear cuenta</h1>
+            <article>
+                <form id="form-alta" class="formulario" action="#" method="get">
+                    <div class="fila-form">
+                        <label class="campo">
+                            <span class="etiqueta">Nombre completo</span>
+                            <input class="entrada" type="text" name="nombre" id="nombre" placeholder="Tu nombre completo" required>
+                        </label>
+                        <label class="campo">
+                            <span class="etiqueta">Nombre de usuario</span>
+                            <input class="entrada" type="text" name="usuario" id="usuario" placeholder="Usuario123">
+                        </label>
+                    </div>
+                    <label class="campo">
+                        <span class="etiqueta">Género</span>
+                        <select class="entrada" name="genero" required>
+                            <option value="" disabled selected>Elige tu género</option>
+                            <option value="mujer">Mujer</option>
+                            <option value="no_biniario">No binario</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </label>
+                    <div class="fila-form">
+                        <label class="campo">
+                            <span class="etiqueta">Contraseña</span>
+                            <input class="entrada" type="password" name="pass" id="pass" placeholder="Al menos 8 caracteres" minlength="8" required>
+                        </label>
+                        <label class="campo">
+                            <span class="etiqueta">Confirmar contraseña</span>
+                            <input class="entrada" type="password" name="pass2" id="pass2" placeholder="Repite la contraseña" minlength="8" required>
+                        </label>
+                    </div>
+                    <label class="campo">
+                        <span class="etiqueta">Fecha de nacimiento</span>
+                        <input class="entrada" type="date" name="nacimiento" id="nacimiento" required>
+                    </label>
+                    <label class="campo">
+                        <span class="etiqueta">Número de contacto</span>
+                        <input class="entrada" type="tel" name="telefono" id="telefono" placeholder="Ej. 612345678">
+                    </label>
+                    <div class="fila-form">
+                        <label class="campo">
+                            <input type="checkbox" id="newsletter" name="newsletter" value="si">
+                            <span class="etiqueta">Quiero recibir la newsletter</span>
+                        </label>
+                        <label class="campo">
+                            <input type="checkbox" id="terminos" name="terminos" required>
+                            <span class="etiqueta">Acepto los <a href="detalle.html">términos y condiciones</a></span>
+                        </label>
+                    </div>
+                    <label class="campo">
+                        <span class="etiqueta">Comentarios</span>
+                        <textarea class="entrada" name="comentarios" id="comentarios" rows="4" placeholder="Escribe tus comentarios"></textarea>
+                    </label>
+                    <div class="fila-form">
+                        <button type="submit" class="boton-info">Crear cuenta</button>
+                        <a href="index.html" class="boton-info">Volver</a>
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <section>
+            <h3>Síguenos</h3>
+            <ul class="lista-redes">
+                <li><a href="wwww.instagram.com" class="enlace-red">Instagram</a></li>
+                <li><a href="www.tiktok.com" class="enlace-red">TikTok</a></li>
+                <li><a href="www.discord.com" class="enlace-red">Discord</a></li>
+            </ul>
+        </section>
+        <section>
+            <p class="texto-pie">The Hybrid Sound © 2025 - Portal de Música Alternativa</p>
+        </section>
+    </footer>
+
+</body>
+</html>

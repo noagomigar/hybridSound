@@ -1,0 +1,63 @@
+# Documentación del Proyecto Web
+
+## Páginas Implementadas
+
+### Página Index
+
+![Captura de index](./md/md1.png)
+![Captura de index](./md/md2.png)
+![Captura de index](./md/md3.png)
+![Captura de index](./md/md4.png)
+
+---
+
+### Página detalle
+
+![Captura de index](./md/md8.png)
+![Captura de index](./md/md9.png)
+![Captura de index](./md/md10.png)
+
+---
+
+### Página de Música
+
+![Captura de index](./md/md6.png)
+![Captura de index](./md/md7.png)
+
+---
+
+### Página de Base de Alta
+
+![Captura de index](./md/md5.png)
+
+---
+
+Inicialmente pensè en usar una paleta de colores mucho más clara pero vi que un fondo oscuro más tipico de los portales de música quedaba mejor. Queda mejor con las portadas de los álbumes, aporta más contraste y hace que el conjunto se vea más profesional.
+
+## 2. Retrospectiva
+
+### Proceso de desarrollo
+
+Primero elaboré toda la estructura HTML de cada página. Después decidí cómo quería organizar mis archivos CSS para no acabar con un único archivo enorme. Separé estilos por categorías (variables, layout, componentes…) y creé un archivo exclusivo para la paleta de colores y las variables globales.
+
+### Qué he aprendido?
+
+He aprendido muchísimo de CSS, bastante más que lo que trabajé en el ciclo medio. Entre lo más destacable:
+
+* Posicionamiento con flex, grid, relative, absolute, etc.
+* Creación de animaciones, efectos y degradados.
+* Cómo estructurar Csss de forma más modular y mantenible.
+
+### Dificultades encontradas
+
+Lo que más me ha costado ha sido:
+
+* Conseguir que cada elemento quedara exactamente donde quería solo con CSS.
+* Reducir la redundancia entre archivos CSS lo maxímo posible y mantener un estilo limpio.
+* Mantener los estilos legibles y organizados sin generar demasiadas líneas.
+
+He avanzado bastante en esa parte, aunque sé que todavía podría mejorarlo.
+
+### Valoración personal
+
+El proyecto me ha parecido muy interesante. Ha habido momentos pesados, sobre todo cuando algo no cuadraba, pero también ha sido una experiencia satisfactoria al empezar a ver resultados claros. Me siento bastante contenta con el resultado final. Sé que hay pequeños detalles que en el futuro quiero retocar para poder presentar este proyecto de forma más profesional, por ejemplo si quiero incluirlo en mi currículum.

@@ -1,0 +1,438 @@
+/* Componentes */
+
+.titulo-seccion {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 6px;
+    display: inline-block;
+    background-image: linear-gradient(90deg, var(--azul-primario), var(--plateado));
+    background-repeat: no-repeat;
+    background-size: 100% 3px;
+    background-position: bottom;
+}
+
+.titulo-articulo {
+    color: var(--plateado);
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.titulo-con-boton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.titulo-con-boton .titulo-seccion {
+    margin-bottom: 0;
+}
+
+.boton-enlace,
+.boton-info, .boton-widget {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: var(--texto-claro);
+    background: linear-gradient(90deg, rgba(46, 168, 255, 0.12), rgba(200, 206, 214, 0.04));
+    border: 1px solid rgba(38, 69, 109, 0.1);
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.boton-titulo {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: var(--plateado);
+    background: linear-gradient(90deg, rgba(70, 20, 221, 0.776), rgba(106, 89, 190, 0.805));
+    border-color: rgba(180, 180, 180, 0.3);
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.hero-botones {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.boton-hero {
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+    border: none;
+}
+
+.boton-hero:hover {
+    transform: scale(1.05);
+}
+
+.boton-hero {
+    background: linear-gradient(90deg, rgba(70, 20, 221, 0.776), rgba(106, 89, 190, 0.805));
+    color: white;
+    box-shadow: 0 4px 15px rgba(120, 75, 160, 0.4);
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--plateado);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-right: 6px;
+    margin-top: 6px;
+}
+
+.festival-info .etiquetas {
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.etiqueta-hero {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ddd;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.hero-tags {
+    display: flex;
+    gap: 10px;
+}
+
+.tarjeta-lanzamiento,
+.card-detalle,
+.card-album,
+.tarjeta-festival,
+.card-festival-mini {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde-sutil);
+    padding: 16px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-festival-mini:hover {
+    transform: translateY(-5px);
+}
+
+.item-artista {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--borde-sutil);
+}
+
+.img-lanzamiento,
+.img-festival,
+.img-artista {
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.img-lanzamiento {
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+.img-artista {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+}
+
+.hero-imagen-contenedor {
+    position: relative;
+    height: 400px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.img-container {
+    height: 140px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.img-mini {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-mini {
+    padding: 15px;
+}
+
+.info-mini h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+.datos-mini {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin: 0;
+}
+
+.img-detalle,
+.cover-album,
+.cover-ep,
+.cover-single {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.titulo-chart {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0;
+    position: relative;
+    display: inline-block;
+}
+
+.titulo-chart::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #ff3cac, #55e7fc);
+    position: absolute;
+    bottom: -11px;
+    left: 0;
+}
+
+.subtitulo-gris {
+    color: #888;
+    font-weight: 400;
+}
+
+.lista-doble-columna li {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #ddd;
+}
+
+.boton-pill {
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.boton-pill:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+}
+
+.card-artista-layout {
+    text-align: center;
+}
+
+.img-circular {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.05);
+}
+
+.track-item {
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mini-cover {
+    width: 48px;
+    height: 48px;
+    border-radius: 4px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.track-meta strong {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.track-meta .sub {
+    color: #b3b3b3;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.track-item::before {
+    color: #888;
+    font-size: 1rem;
+    width: 20px;
+    text-align: center;
+    margin-right: 5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.card-album,
+.card-ep,
+.card-eps,
+.card-single,
+.item-artista,
+.sim-art {
+    background: var(--fondo-card);
+    border: 1px solid var(--borde-sutil);
+    padding: 16px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    height: 100%;
+    transition: transform 0.2s ease;
+}
+
+.cover-album,
+.cover-ep,
+.cover-single,
+.img-artista,
+.sim-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    height: auto;
+}
+
+.img-hero {
+    object-fit: cover;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.titulo-artista-hero {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.hero-info .texto-sec {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #cccccc;
+    max-width: 90%;
+    margin-bottom: 30px;
+}
+
+.meta-artista-grid {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.meta-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: #8a63e5;
+}
+
+.meta-data {
+    color: #fff;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.hero-info .boton-info {
+    padding: 12px 28px;
+    font-size: 1rem;
+    border-radius: 10px;
+}
+
+.estadisticas {
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.icono-stats {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.formulario {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 40px 50px;
+    border-radius: 16px;
+    border: 1px solid var(--borde-sutil);
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.entrada {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 14px 16px;
+    border-radius: 8px;
+    color: #fff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    margin-top: 8px;
+}
+
+.campo .etiqueta {
+    font-size: 0.9rem;
+    color: var(--plateado);
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.campo input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.1);
+    accent-color: var(--azul-primario);
+}

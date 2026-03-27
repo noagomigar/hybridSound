@@ -1,0 +1,47 @@
+/* Variables globales */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables de la paleta */
+:root {
+    /* Paleta de Colores */
+    --fondo: #060607;
+    --azul-primario: #2ea8ff;
+    --morado-accent: #8a63e5;
+    
+    /* Textos */
+    --texto-claro: #e9eef3;
+    --texto-secundario: #aab3bb;
+    --plateado: #c8ced6;
+    
+    /* Bordes y Fondos */
+    --borde-sutil: rgba(255, 255, 255, 0.08);
+    --fondo-card: linear-gradient(180deg, rgba(20, 22, 26, 0.9), rgba(10, 12, 15, 0.95));
+    --fondo-input: rgba(0, 0, 0, 0.3);
+    
+    /* Degradados */
+    --grad-azul-plateado: linear-gradient(135deg, var(--azul-primario), var(--plateado));
+    --grad-premium: linear-gradient(90deg, #4614dd, #6a59be);
+}
+
+/* Configuración del body */
+body.fondo-oscuro {
+    background-color: var(--fondo);
+    color: var(--texto-claro);
+    font-family: "Poppins", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Enlaces por defecto */
+a {
+    text-decoration: none;
+    color: var(--azul-primario);
+    transition: color 0.3s ease;
+}
